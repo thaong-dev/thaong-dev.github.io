@@ -1,0 +1,20 @@
+# Open-source components of this app (Settings > About and licences, dora/shell/about_screen.h).
+# name|licence|text file in this folder (empty = none)|copyright notice
+# Keep it in step with DORA_EXTRA_THIRDPARTY of source/cmake/ProjectOptions.cmake. Replace the generic texts with the upstream
+# LICENSE / COPYING files (they carry the exact copyright lines) before a store release.
+Axmol Engine|MIT|MIT.txt|
+{fmt}|MIT|MIT.txt|
+spdlog|MIT|MIT.txt|
+zlib|Zlib|Zlib.txt|
+OpenSSL|Apache-2.0|Apache-2.0.txt|
+pugixml|MIT|MIT.txt|
+JSON for Modern C++ (nlohmann/json)|MIT|MIT.txt|
+libsodium|ISC|ISC.txt|
+SQLCipher|BSD-3-Clause|BSD-3-Clause.txt|
+IXWebSocket|BSD-3-Clause|BSD-3-Clause.txt|
+OpenCV|Apache-2.0|Apache-2.0.txt|
+ZXing-C++|Apache-2.0|Apache-2.0.txt|
+libwebsockets|MIT|MIT.txt|
+OpenXLSX|BSD-3-Clause|BSD-3-Clause.txt|
+csv-parser|MIT|MIT.txt|
+libcimbar|MPL-2.0|MPL-2.0.txt|
