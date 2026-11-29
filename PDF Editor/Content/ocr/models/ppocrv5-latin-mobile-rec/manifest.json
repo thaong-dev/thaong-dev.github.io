@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "bundleId": "ppocrv5-latin-mobile-rec",
+  "revision": 1,
+  "role": "recognizer",
+  "runtime": "ncnn",
+  "runtimeVersion": "pnnx",
+  "modelFamily": "latin_PP-OCRv5_mobile_rec",
+  "license": "Apache-2.0",
+  "source": {
+    "repository": "https://huggingface.co/PaddlePaddle/latin_PP-OCRv5_mobile_rec",
+    "revision": ""
+  },
+  "files": [
+    {
+      "key": "param",
+      "path": "model.ncnn.param",
+      "sha256": "370462752838ec21f79bf2d03211d78527f58a1f36b7b7c79e2ae3dc93aae499",
+      "bytes": 19352
+    },
+    {
+      "key": "weights",
+      "path": "model.ncnn.bin",
+      "sha256": "0ffebbebf4cec1b54b0b0fa08a64c85683be0a8bae5a24920382155bf88f92ed",
+      "bytes": 3995900
+    },
+    {
+      "key": "dictionary",
+      "path": "dict.txt",
+      "sha256": "ccbcc45730b3fbbd9050c5bc74db6a99067141ef1035e3d14889a84a6b9b1aff",
+      "bytes": 2616
+    }
+  ],
+  "input": {
+    "blob": "in0",
+    "shape": [
+      1,
+      3,
+      48,
+      -1
+    ]
+  },
+  "output": {
+    "blob": "out0",
+    "shape": [
+      1,
+      -1,
+      838
+    ]
+  },
+  "preprocess": {
+    "channelOrder": "bgr",
+    "mean": [
+      127.5,
+      127.5,
+      127.5
+    ],
+    "normScale": [
+      0.00784313725490196,
+      0.00784313725490196,
+      0.00784313725490196
+    ],
+    "inputHeight": 48,
+    "maxInputWidth": 960,
+    "alignment": 1
+  },
+  "ctc": {
+    "blankIndex": 0,
+    "hasSpaceToken": true
+  },
+  "scripts": [
+    "Latn"
+  ],
+  "direction": "ltr",
+  "scoreMethod": "ctc.mean_max_prob"
+}

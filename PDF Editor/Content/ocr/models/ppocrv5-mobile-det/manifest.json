@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "bundleId": "ppocrv5-mobile-det",
+  "revision": 1,
+  "role": "detector",
+  "runtime": "ncnn",
+  "runtimeVersion": "pnnx",
+  "modelFamily": "PP-OCRv5_mobile_det",
+  "license": "Apache-2.0",
+  "source": {
+    "repository": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det",
+    "revision": ""
+  },
+  "files": [
+    {
+      "key": "param",
+      "path": "model.ncnn.param",
+      "sha256": "a132b123be022c4cc9cb5a1c15daf571c681e3d1bbf3640323e4a988c0fed615",
+      "bytes": 23530
+    },
+    {
+      "key": "weights",
+      "path": "model.ncnn.bin",
+      "sha256": "6ac1844ccec3a93922bf7aa5126e940cfa9ea11e53e38b2ad169166e3ebf50bc",
+      "bytes": 2357216
+    }
+  ],
+  "input": {
+    "blob": "in0",
+    "shape": [
+      1,
+      3,
+      -1,
+      -1
+    ]
+  },
+  "output": {
+    "blob": "out0",
+    "shape": [
+      1,
+      1,
+      -1,
+      -1
+    ]
+  },
+  "preprocess": {
+    "channelOrder": "bgr",
+    "mean": [
+      123.675,
+      116.28,
+      103.53
+    ],
+    "normScale": [
+      0.017124753831663668,
+      0.01750700280112045,
+      0.017429193899782137
+    ],
+    "maxInputSide": 960,
+    "alignment": 32
+  },
+  "db": {
+    "binaryThreshold": 0.3,
+    "boxThreshold": 0.6,
+    "unclipRatio": 1.5,
+    "minSide": 3
+  },
+  "outputStride": 1,
+  "direction": "ltr",
+  "scoreMethod": "db.box_mean"
+}
