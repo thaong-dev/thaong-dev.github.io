@@ -1,20 +1,22 @@
-# Open-source components of this app (Settings > About and licences, dora/shell/about_screen.h).
+# Open-source components of THIS app (Settings > About, dora/shell/about_screen.h). The About screen shows one row per licence, never one per library.
 # name|licence|text file in this folder (empty = none)|copyright notice
-# Keep it in step with DORA_EXTRA_THIRDPARTY of source/cmake/ProjectOptions.cmake. Replace the generic texts with the upstream
-# LICENSE / COPYING files (they carry the exact copyright lines) before a store release.
-Axmol Engine|MIT|MIT.txt|
-{fmt}|MIT|MIT.txt|
-spdlog|MIT|MIT.txt|
-zlib|Zlib|Zlib.txt|
-OpenSSL|Apache-2.0|Apache-2.0.txt|
-pugixml|MIT|MIT.txt|
-JSON for Modern C++ (nlohmann/json)|MIT|MIT.txt|
-libsodium|ISC|ISC.txt|
-SQLCipher|BSD-3-Clause|BSD-3-Clause.txt|
-IXWebSocket|BSD-3-Clause|BSD-3-Clause.txt|
-OpenCV|Apache-2.0|Apache-2.0.txt|
-ZXing-C++|Apache-2.0|Apache-2.0.txt|
-libwebsockets|MIT|MIT.txt|
-OpenXLSX|BSD-3-Clause|BSD-3-Clause.txt|
-csv-parser|MIT|MIT.txt|
-libcimbar|MPL-2.0|MPL-2.0.txt|
+# Only what this app ships. Keep it in step with DORA_EXTRA_THIRDPARTY of source/cmake/ProjectOptions.cmake and the framework libs the app links.
+# The texts here are the generic licence texts; the copyright holders are in the 4th column. Check each holder against the upstream LICENSE /
+# COPYING file (years, extra notices) before a store release.
+Axmol Engine|MIT|MIT.txt|Copyright (c) Axmol Engine contributors
+{fmt}|MIT|MIT.txt|Copyright (c) Victor Zverovich and {fmt} contributors
+spdlog|MIT|MIT.txt|Copyright (c) Gabi Melman
+pugixml|MIT|MIT.txt|Copyright (c) Arseny Kapoulkine
+JSON for Modern C++ (nlohmann/json)|MIT|MIT.txt|Copyright (c) Niels Lohmann
+zlib|Zlib|Zlib.txt|Copyright (c) Jean-loup Gailly and Mark Adler
+libsodium|ISC|ISC.txt|Copyright (c) Frank Denis
+OpenSSL|Apache-2.0|Apache-2.0.txt|Copyright (c) The OpenSSL Project Authors
+SQLCipher|BSD-3-Clause|BSD-3-Clause.txt|Copyright (c) Zetetic LLC
+IXWebSocket|BSD-3-Clause|BSD-3-Clause.txt|Copyright (c) Machine Zone, Inc.
+OpenXLSX|BSD-3-Clause|BSD-3-Clause.txt|Copyright (c) Kenneth Troldal Balslev
+csv-parser|MIT|MIT.txt|Copyright (c) Vincent La
+ZXing-C++|Apache-2.0|Apache-2.0.txt|Copyright (c) Nu-book Inc. and contributors
+miniaudio|Public domain or MIT-0|MIT-0.txt|Copyright (c) David Reid
+libwebsockets|MIT|MIT.txt|Copyright (c) Andy Green and libwebsockets contributors
+OpenCV|Apache-2.0|Apache-2.0.txt|Copyright (c) OpenCV team
+libcimbar|MPL-2.0|MPL-2.0.txt|Copyright (c) libcimbar contributors
